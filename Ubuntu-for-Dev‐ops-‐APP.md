@@ -17,12 +17,14 @@ sudo apt install maven
 * STS
 > Download the STS installer package
 ```
-
-tar -xzf spring-tool-suite-4-4.18.1.RELEASE-e4.27.0-linux.gtk.x86_64.tar.gz
+wget https://cdn.spring.io/spring-tools/release/STS4/4.28.0.RELEASE/dist/e4.34/spring-tool-suite-4-4.28.0.RELEASE-e4.34.0-linux.gtk.x86_64.tar.gz
+```
+```
+tar -xzf spring-tool-suite-4-4.28.0.RELEASE-e4.34.0-linux.gtk.x86_64.tar.gz
 ```
 Move the extracted folder to the /opt directory:
 ```
-sudo mv sts-4.18.1.RELEASE /opt/
+sudo mv sts-4.28.0.RELEASE /opt/
 ```
 Create a desktop entry for easy access:
 ```
@@ -33,8 +35,8 @@ Add the following content to the file:
 [Desktop Entry]
 Name=SpringSource Tool Suite
 Comment=Spring Tool Suite
-Exec=/opt/sts-4.18.1.RELEASE/SpringToolSuite4
-Icon=/opt/sts-4.18.1.RELEASE/icon.xpm
+Exec=/opt/sts-4.28.0.RELEASE/SpringToolSuite4
+Icon=/opt/sts-4.28.0.RELEASE/icon.xpm
 StartupNotify=true
 Terminal=false
 Type=Application
@@ -71,7 +73,7 @@ $KAFKA_HOME/bin/kafka-server-start.sh $KAFKA_HOME/config/server.properties
 ```
 ESET 
 ```
-wget --no-check-certificate --user=infra_transfer --password=Ecssupport09 [https://192.168.76.142/remote.php/webdav/Admin%20Softwares/UBUNTU/PROTECTAgentInstaller.sh](https://192.168.76.142/remote.php/webdav/Admin%20Softwares/UBUNTU/PROTECTAgentInstaller.sh 
+wget --no-check-certificate --user=infra_transfer --password=Ecssupport09 https://192.168.76.142/remote.php/webdav/Admin%20Softwares/UBUNTU/PROTECTAgentInstaller.sh
 ```
 ```
 sudo sh ./PROTECTAgentInstaller.sh   
