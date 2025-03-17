@@ -34,6 +34,8 @@ Adding HDD
 ```
 lsblk
  ```
+
+idf latest added hdd is not sdb then init 6
 ```
 fdisk /dev/sdb
 ```
