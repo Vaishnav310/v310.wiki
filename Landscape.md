@@ -1,0 +1,24 @@
+
+# Landscape Client install
+```
+sudo apt install landscape-client
+```
+```
+sudo landscape-config --computer-title "My Web Server" --account-name standalone  --url https://192.168.65.111/message-system --ping-url http://192.168.65.111/ping
+```
+```
+scp luser@192.168.65.111:/etc/ssl/certs/landscape_server_ca.crt .
+```
+```
+sudo chown root:root landscape_server_ca.crt
+```
+```
+sudo mv landscape_server_ca.crt /etc/landscape/
+```
+```
+sudo nano /etc/landscape/client.conf
+```
+`in that file paste this at last`
+```
+ssl_public_key = /etc/landscape/landscape_server_ca.crt
+```
