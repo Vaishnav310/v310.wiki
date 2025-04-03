@@ -20,5 +20,7 @@ sudo nano /etc/landscape/client.conf
 ```
 `in that file paste this at last`
 ```
+include_manager_plugins = ScriptExecution
+script_users = root,landscape,nobody
 ssl_public_key = /etc/landscape/landscape_server_ca.crt
 ```
