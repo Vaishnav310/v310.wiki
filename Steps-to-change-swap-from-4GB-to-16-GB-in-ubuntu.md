@@ -18,10 +18,10 @@ sudo rm -f /swapfile
 
 ### Create a new 8GB swap file: 
  ``` 
-sudo fallocate -l 8G /swapfile || sudo dd if=/dev/zero of=/swapfile bs=1M count=8192 
-sudo chmod 600 /swapfile 
-sudo mkswap /swapfile 
-sudo swapon /swapfile 
+sudo fallocate -l 16G /swapfile || sudo dd if=/dev/zero of=/swapfile bs=1M count=16384
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
   ```  
 
 ### Verify the new swap: 
