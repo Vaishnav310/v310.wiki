@@ -4,10 +4,10 @@
 sudo apt install landscape-client
 ```
 ```
-sudo landscape-config --computer-title "My Web Server" --account-name standalone  --url https://192.168.65.111/message-system --ping-url http://192.168.65.111/ping
+sudo landscape-config --computer-title "My Web Server" --account-name standalone  --url https://192.168.65.111/message-system --ping-url http://192.168.65.165/ping
 ```
 ```
-scp luser@192.168.65.111:/etc/ssl/certs/landscape_server_ca.crt .
+scp luser@192.168.65.165:/etc/ssl/certs/landscape_server_ca.crt .
 ```
 ```
 sudo chown root:root landscape_server_ca.crt
