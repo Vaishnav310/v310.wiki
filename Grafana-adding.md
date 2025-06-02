@@ -5,7 +5,7 @@ sudo dpkg -i alloy-1.8.3-1.amd64.deb
 ```
 ### Redhat
 ```
-rpm -i alloy-1.8.3-1.amd64.deb
+rpm -i alloy-1.8.3-1.amd64.rpm
 ```
 
 ```
@@ -50,6 +50,9 @@ sudo systemctl start alloy.service
 ```
 ```
 sudo systemctl enable alloy.service
+```
+```
+sudo systemctl status alloy.service
 ```
 
 
