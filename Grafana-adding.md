@@ -3,6 +3,11 @@
 ```
 sudo dpkg -i alloy-1.8.3-1.amd64.deb
 ```
+### Redhat
+```
+rpm -i alloy-1.8.3-1.amd64.deb
+```
+
 ```
 cd /etc/alloy/
 ```
