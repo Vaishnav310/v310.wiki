@@ -27,4 +27,8 @@ iscsiadm -m discovery -t sendtargets -p 192.168.75.251 :3260
 ```
 iscsiadm -m node -T iqn.1991-05.com.microsoft:ecstvm-storage2-ppptechdb-192.168.75.150-target --login 
 ```
+### To refersh SAN after adding space
+```
+iscsiadm -m session --rescan
+```
 > It should show a successful
