@@ -38,7 +38,7 @@ authorized_keys
 
 ✅ To generate a new SSH key pair
 ```
-ssh-keygen -t rsa -b 4096 -f ~/.ssh/filename
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa
 ```
 It creates:
 
@@ -48,7 +48,14 @@ It creates:
 
 Then you can copy the public key to a remote machine using:
 ```
-ssh-copy-id -i ~/.ssh/filename.pub ubuntu@<INSTANCE-PUBLIC-IP>
+ssh-copy-id -i ~/.ssh/id_rsa.pub ubuntu@<INSTANCE-PUBLIC-IP>
 ```
 
-
+## Inventory setup
+```
+sudo nano inventory.ini
+```
+To check if its working
+```
+ansible -i inventory.ini -m ping all
+```
