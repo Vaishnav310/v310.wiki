@@ -11,6 +11,8 @@ sudo apt install -y python3 python3-pip python3-venv git sshpass
 Create a Python virtual environment
 ```
 python3 -m venv ~/ansible-venv
+```
+```
 source ~/ansible-venv/bin/activate
 ```
 Install latest ansible with pip
@@ -26,4 +28,27 @@ To check if its working
 ```
 ansible localhost -m ping --connection=local
 ```
+# Config of Ansible
+To check if a key pair exists (private + public):
+```
+sudo ls /root/.ssh/
+```
+If it only lists:
+authorized_keys
+
+✅ To generate a new SSH key pair
+```
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/filename
+```
+It creates:
+
+~/.ssh/filename (private key)
+
+~/.ssh/filename.pub (public key)
+
+Then you can copy the public key to a remote machine using:
+```
+ssh-copy-id -i ~/.ssh/filename.pub ubuntu@<INSTANCE-PUBLIC-IP>
+```
+
 
