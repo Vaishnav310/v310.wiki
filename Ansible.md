@@ -59,3 +59,36 @@ To check if its working
 ```
 ansible -i inventory.ini -m ping all
 ```
+## Playbook creation and execution
+```
+sudo nano Git_installation_playbook.yaml
+```
+paste it inside
+```
+---
+- name: Install Git on remote servers
+  hosts: all
+  become: true  # Run as root using sudo
+  tasks:
+
+    - name: Ensure Git is installed (Ubuntu/Debian)
+      apt:
+        name: git
+        state: present
+      when: ansible_os_family == "Debian"
+
+    - name: Ensure Git is installed (RHEL/CentOS)
+      yum:
+        name: git
+        state: present
+      when: ansible_os_family == "RedHat"
+```
+To apply to all host in inventory 
+```
+ansible-playbook -i inventory.ini Git_installation_playbook.yaml
+```
+For exectuting as non root user eg:imsadmin
+```
+ansible-playbook -i inventory.ini Git_installation_playbook.yaml --ask-become-pass
+
+```
