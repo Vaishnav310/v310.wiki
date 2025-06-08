@@ -92,3 +92,7 @@ For exectuting as non root user eg:imsadmin
 ansible-playbook -i inventory.ini Git_installation_playbook.yaml --ask-become-pass
 
 ```
+## Ansible galaxy role
+```
+ansible-galaxy role init myrole
+```
