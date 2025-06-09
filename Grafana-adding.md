@@ -30,6 +30,13 @@ prometheus.relabel "filter_metrics" {
     regex         = "dev"
   }
 
+  rule {
+    action        = "replace"
+    source_labels = ["host"]
+    target_label  = "host"
+    replacement   = "replacewithhostIP"
+  }
+
   forward_to = [prometheus.remote_write.metrics_service.receiver]
 }
 
