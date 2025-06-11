@@ -9,10 +9,7 @@ rpm -i alloy-1.8.3-1.amd64.rpm
 ```
 
 ```
-cd /etc/alloy/
-```
-```
- vi config.alloy
+ vi /etc/alloy/config.alloy
 ```
 ```
 prometheus.exporter.unix "local_system" { }
@@ -32,24 +29,25 @@ prometheus.relabel "filter_metrics" {
 
   rule {
     action        = "replace"
-    source_labels = ["host"]
-    target_label  = "host"
-    replacement   = "replacewithhostIP"
+    source_labels = ["instance"]
+    target_label  = "instance"
+    replacement   = "ReplaceHostIP"
   }
 
   forward_to = [prometheus.remote_write.metrics_service.receiver]
 }
 
 prometheus.remote_write "metrics_service" {
-    endpoint {
-        url = "http://192.168.74.250:30909/api/v1/write"
+  endpoint {
+    url = "http://192.168.74.250:30909/api/v1/write"
 
-        // basic_auth {
-        //   username = "admin"
-        //   password = "admin"
-        // }
-    }
+    // basic_auth {
+    //   username = "admin"
+    //   password = "admin"
+    // }
+  }
 }
+
 
 ```
 ```
