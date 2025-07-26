@@ -34,4 +34,12 @@ sudo systemctl enable NetworkManager
 sudo systemctl start NetworkManager
 ```
 Now you should see ens18 in nmtui.
-
+# /etc/netplan/01-netcfg.yaml
+For DHCP in UBUNTU servers
+```
+network:
+  version: 2
+  ethernets:
+    eth0:
+      dhcp4: true
+```
