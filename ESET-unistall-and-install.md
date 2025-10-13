@@ -7,7 +7,7 @@ set -e
 
 # 1. Remove existing ESET installation (if any)
 echo "Removing existing ESET installation (if present)..."
-sudo apt remove --purge ees -y
+sudo apt remove --purge eea -y
 
 # 2. Define installer URL
 INSTALLER_URL="https://download.liveinstaller.eset.systems/c8168b4b-98bb-4e3f-7a68-5fbe106fdd44/epi_lin_live_installer.sh"
