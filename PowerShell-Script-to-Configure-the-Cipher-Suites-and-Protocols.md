@@ -56,3 +56,7 @@ Set-ItemProperty -Path $regPathCipher -Name "CipherList" -Value $cipherSuites -F
 Write-Host "Cipher suites and protocols updated. Please restart the system or service to apply changes."
 
 ```
+### Verify the cipher suites:
+```
+Get-TlsCipherSuite | Format-Wide
+```
