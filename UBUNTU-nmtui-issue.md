@@ -43,3 +43,24 @@ network:
     eth0:
       dhcp4: true
 ```
+
+
+## Ensure NetworkManager is allowed to manage interfaces
+Edit NetworkManager config and set “managed=true”, then restart NetworkManager:
+
+```
+sudo nano /etc/NetworkManager/NetworkManager.conf
+```
+Add (or ensure) this exists:
+
+```
+[ifupdown]
+managed=true
+
+```
+Then:
+
+```
+sudo systemctl restart NetworkManager
+
+```
