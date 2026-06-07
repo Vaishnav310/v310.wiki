@@ -21,3 +21,32 @@ To replace vi
 ```
 sudo update-alternatives --install /usr/bin/vi vi /usr/bin/nvim 60
 ```
+***
+FZF
+```
+sudo apt install fzf
+```
+To add fzf to key bind ctl+F and open in nano 
+```
+sudo nano /etc/bash.bashrc
+```
+paste this at end
+```
+# ===== FZF SMART FILE OPENER =====
+fzf_open_file() {
+  local file
+
+  file=$(find . -type f 2>/dev/null | fzf --preview 'cat {}')
+
+  if [ -n "$file" ]; then
+    nano "$file"
+  fi
+}
+
+bind '"\C-f": "fzf_open_file\n"'
+
+```
+Apply
+```
+source /etc/bash.bashrc
+```
