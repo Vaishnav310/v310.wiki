@@ -29,6 +29,7 @@ sudo apt install fzf
 To add fzf to key bind ctl+F and open in nano 
 ```
 sudo nano /etc/bash.bashrc
+nano /root/.bashrc
 ```
 paste this at end
 ```
@@ -49,4 +50,5 @@ bind '"\C-f": "fzf_open_file\n"'
 Apply
 ```
 source /etc/bash.bashrc
+source /root/.bashrc
 ```
